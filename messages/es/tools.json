@@ -332,5 +332,33 @@
       "unbalanced": "Paréntesis o llaves sin cerrar en {detail}.",
       "unknownSource": "Origen no soportado: {detail}"
     }
+  },
+  "keypair-generator": {
+    "algorithm": "Algoritmo",
+    "size": "Tamaño",
+    "curve": "Curva",
+    "usage": "Uso",
+    "signing": "Firma",
+    "encryption": "Cifrado",
+    "format": "Formato",
+    "generate": "Generar nuevo par",
+    "generating": "Generando…",
+    "publicKey": "Llave pública",
+    "privateKey": "Llave privada",
+    "secret": "secreta",
+    "publicHint": "Puedes compartirla: sirve para verificar firmas o para cifrar.",
+    "privateHint": "No la compartas ni la subas a un repositorio. Con ella se firma y se descifra.",
+    "download": "Descargar",
+    "error": "Este navegador no pudo generar el par. Prueba con otro algoritmo o actualiza el navegador.",
+    "footer": "Las llaves se generan en tu navegador con Web Crypto y nunca salen de tu dispositivo.",
+    "familyHint": {
+      "RSA": "RSA: la opción más compatible (TLS, JWT RS256). 2048 bits es el mínimo recomendado.",
+      "ECDSA": "ECDSA: llaves cortas y rápidas. P-256 es ES256 en JWT.",
+      "Ed25519": "Ed25519: moderna, rápida y con llaves muy cortas (EdDSA en JWT). Requiere un navegador reciente."
+    },
+    "formatHint": {
+      "pem": "PEM: SPKI para la pública y PKCS#8 para la privada, como OpenSSL.",
+      "jwk": "JWK: JSON listo para JOSE y JWT."
+    }
   }
 }

@@ -25,6 +25,10 @@ export const CHANGELOG: ChangelogEntry[] = [
         es: "Nueva página de novedades y enlace para sugerir herramientas.",
         en: "New changelog page and a link to suggest tools.",
       },
+      {
+        es: "Generador de llaves rediseñado: opciones agrupadas y con nombre, par generado al abrir, botones para descargar cada llave y textos en español.",
+        en: "Redesigned key pair generator: grouped, labeled options, a pair ready on load, download buttons for each key and translated copy.",
+      },
     ],
   },
   {

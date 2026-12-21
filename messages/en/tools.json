@@ -332,5 +332,33 @@
       "unbalanced": "Unbalanced brackets in {detail}.",
       "unknownSource": "Unsupported source: {detail}"
     }
+  },
+  "keypair-generator": {
+    "algorithm": "Algorithm",
+    "size": "Key size",
+    "curve": "Curve",
+    "usage": "Usage",
+    "signing": "Signing",
+    "encryption": "Encryption",
+    "format": "Format",
+    "generate": "Generate new pair",
+    "generating": "Generating…",
+    "publicKey": "Public key",
+    "privateKey": "Private key",
+    "secret": "secret",
+    "publicHint": "Safe to share: used to verify signatures or to encrypt.",
+    "privateHint": "Never share it or commit it to a repository. It signs and decrypts.",
+    "download": "Download",
+    "error": "This browser could not generate the pair. Try another algorithm or update your browser.",
+    "footer": "Keys are generated in your browser with Web Crypto and never leave your device.",
+    "familyHint": {
+      "RSA": "RSA: the most compatible choice (TLS, JWT RS256). 2048 bits is the recommended minimum.",
+      "ECDSA": "ECDSA: short, fast keys. P-256 is ES256 in JWT.",
+      "Ed25519": "Ed25519: modern, fast and very short keys (EdDSA in JWT). Needs a recent browser."
+    },
+    "formatHint": {
+      "pem": "PEM: SPKI for the public key and PKCS#8 for the private key, like OpenSSL.",
+      "jwk": "JWK: JSON ready for JOSE and JWT."
+    }
   }
 }
