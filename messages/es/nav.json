@@ -1,0 +1,17 @@
+{
+  "search": "Buscar herramientas...",
+  "searchShort": "Buscar",
+  "searchEmpty": "No se encontraron herramientas",
+  "toggleTheme": "Cambiar tema",
+  "toggleLocale": "Cambiar idioma",
+  "home": "Inicio",
+  "toolsLink": "Herramientas",
+  "about": "Acerca de",
+  "privacy": "Privacidad",
+  "menu": "Abrir menú",
+  "collapseToolsList": "Contraer lista de herramientas",
+  "expandToolsList": "Expandir lista de herramientas",
+  "sourceCode": "Código en GitHub",
+  "suggestTool": "Sugiere una herramienta",
+  "changelog": "Novedades"
+}

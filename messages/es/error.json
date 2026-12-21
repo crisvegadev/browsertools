@@ -1,0 +1,7 @@
+{
+  "title": "Algo salió mal",
+  "description": "Ocurrió un error inesperado al cargar esta página. Puedes intentarlo de nuevo o volver al inicio.",
+  "retry": "Reintentar",
+  "home": "Volver al inicio",
+  "digest": "ID del error"
+}

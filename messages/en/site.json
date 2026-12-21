@@ -1,0 +1,8 @@
+{
+  "name": "browsertools.dev",
+  "nameShort": "browsertools",
+  "tagline": "The browser-side swiss-army knife for devs",
+  "description": "Encoders, decoders, generators, formatters and more. Everything runs 100% in your browser: no servers, no cookies, no ads.",
+  "homeTitle": "browsertools.dev – Free Developer Tools in Your Browser",
+  "homeDescription": "Free online developer tools: JSON formatter, CSS minifier, curl to code, JSONPath, UUID and hash generators and 40+ more. 100% in your browser, no cookies."
+}

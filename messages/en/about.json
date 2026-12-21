@@ -1,0 +1,25 @@
+{
+  "title": "About",
+  "lede": "browsertools.dev is a set of dev utilities that runs 100% in your browser. No backend, no accounts, no ads, no bullshit.",
+  "whyTitle": "// why this exists",
+  "why": [
+    "Because we're sick of seeing intrusive ads on top of every base64 decoder.",
+    "Because paying to paste a JWT and see its payload makes no sense.",
+    "Because when a random site asks you to upload your token, JSON or password to their server, there's no way to know where that data actually ends up.",
+    "Because the basic tools every dev uses daily should be fast, free and private by default."
+  ],
+  "howTitle": "// how it works",
+  "how": [
+    "All processing happens in your browser using native Web APIs (crypto.subtle, TextEncoder, URL, etc).",
+    "There is no backend server. No database. No accounts. No cookies.",
+    "Nothing leaves your tab — you can verify it yourself by opening your devtools Network panel."
+  ],
+  "trackingTitle": "// about tracking",
+  "tracking": "The only tracker we use is Umami — cookieless, no fingerprinting, anonymous aggregated metrics. We use it only to learn which tools are useful and which ones to build next. Nothing else.",
+  "authorTitle": "// author",
+  "authorLine": "Made with <3 by crisvegadev",
+  "authorSite": "crisvega.dev",
+  "thanksTitle": "// thanks",
+  "thanks": "If this saves you time, share it with another dev. Found a bug or missing a tool? Open an issue.",
+  "cta": "Browse tools"
+}

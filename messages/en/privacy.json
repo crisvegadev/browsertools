@@ -1,0 +1,29 @@
+{
+  "title": "Privacy",
+  "lede": "Short policy, no tricks. What we do with your data is literally nothing.",
+  "updated": "Last updated",
+  "dataTitle": "// what data we collect",
+  "dataNone": "Nothing. Zero. No email, no account, nothing uploaded to any server.",
+  "processingTitle": "// what happens with what you type into the tools",
+  "processing": [
+    "All computation (hashes, base64, JWT, regex, CIDR, HMAC, etc.) happens in your browser.",
+    "Text you paste never leaves your tab.",
+    "We don't store anything on servers. No logs with your content."
+  ],
+  "cookiesTitle": "// cookies",
+  "cookies": "We don't use tracking or third-party cookies. What the app stores stays in your browser's localStorage and is never sent: your theme and language, the sidebar state, the JSON you save by hand in the formatter and the API Request Builder collections. You can delete it from each tool or by clearing this site's data in your browser.",
+  "analyticsTitle": "// analytics",
+  "analytics": "We use Umami, self-hosted at analytics.crisvega.dev: cookieless analytics without fingerprinting. It only receives anonymous aggregated metrics: visited page, approximate country and referrer. URLs are recorded without query parameters or hash, so it never receives what you type into a tool. If your browser sends Do Not Track, nothing is recorded. The only reason we use it is to know which tools are used most and prioritize improvements.",
+  "thirdPartyTitle": "// third parties",
+  "thirdParty": "No ads. No data brokers. No CDNs profiling users. Assets (fonts, scripts) are served from the same domain.",
+  "rightsTitle": "// your rights",
+  "rights": "Since we don't collect personal data, there's nothing to delete, export or rectify. If you still want to reach out, contact us at crisvega.dev.",
+  "changesTitle": "// changes",
+  "changes": "If anything ever changes, it'll be published here and the date above will be updated.",
+  "optOut": {
+    "disable": "Turn off analytics in this browser",
+    "enable": "Turn analytics back on",
+    "statusOn": "Analytics are on in this browser.",
+    "statusOff": "Analytics are off in this browser."
+  }
+}

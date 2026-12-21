@@ -1,0 +1,17 @@
+{
+  "search": "Search tools...",
+  "searchShort": "Search",
+  "searchEmpty": "No tools found",
+  "toggleTheme": "Toggle theme",
+  "toggleLocale": "Change language",
+  "home": "Home",
+  "toolsLink": "Tools",
+  "about": "About",
+  "privacy": "Privacy",
+  "menu": "Open menu",
+  "collapseToolsList": "Collapse tools list",
+  "expandToolsList": "Expand tools list",
+  "sourceCode": "Source on GitHub",
+  "suggestTool": "Suggest a tool",
+  "changelog": "Changelog"
+}

@@ -1,0 +1,26 @@
+name: Feature / improvement
+description: New tool, behavior or improvement
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem or motivation
+      description: What need does this address? Who is it for?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed solution
+      description: What should happen? Keep it outcome-focused, implementation details go in the PR.
+    validations:
+      required: true
+  - type: checkboxes
+    id: scope
+    attributes:
+      label: Scope
+      options:
+        - label: New tool
+        - label: Existing tool improvement
+        - label: Platform / infrastructure

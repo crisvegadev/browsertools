@@ -1,0 +1,336 @@
+{
+  "common": {
+    "input": "Entrada",
+    "output": "Salida",
+    "copy": "Copiar",
+    "copied": "Copiado",
+    "size": "Tamaño",
+    "saved": "ahorrado",
+    "category": "Categoría",
+    "from": "De",
+    "to": "A",
+    "download": "Descargar",
+    "generate": "Generar",
+    "explanation": "Explicación",
+    "examples": "Ejemplos comunes",
+    "statistics": "Estadísticas",
+    "preview": "Vista previa",
+    "invalid": "Entrada inválida"
+  },
+  "qr-code": {
+    "text": "Texto o URL",
+    "placeholder": "https://browsertools.dev",
+    "size": "Tamaño",
+    "generate": "Generar QR",
+    "download": "Descargar PNG"
+  },
+  "markdown-html": {
+    "markdown": "Markdown",
+    "placeholder": "# Título\n\nEscribe markdown aquí...",
+    "editor": "Editor",
+    "split": "Dividir",
+    "preview": "Vista previa",
+    "htmlOutput": "Salida HTML",
+    "copy": "Copiar",
+    "persist": "Persistir",
+    "shortcutSave": "Cmd/Ctrl+S exporta .md"
+  },
+  "css-minifier": {
+    "input": "CSS de entrada",
+    "output": "Minificado",
+    "placeholder": "Pega el código CSS aquí...",
+    "size": "Tamaño",
+    "copy": "Copiar",
+    "saved": "ahorrado"
+  },
+  "xml-formatter": {
+    "input": "XML de entrada",
+    "output": "Formateado",
+    "placeholder": "<root><item /></root>",
+    "copy": "Copiar",
+    "invalid": "XML inválido"
+  },
+  "unit-converter": {
+    "category": "Categoría",
+    "from": "De",
+    "to": "A",
+    "categories": {
+      "length": "Longitud",
+      "weight": "Peso",
+      "temperature": "Temperatura"
+    },
+    "units": {
+      "m": "Metros",
+      "km": "Kilómetros",
+      "cm": "Centímetros",
+      "mm": "Milímetros",
+      "mi": "Millas",
+      "yd": "Yardas",
+      "ft": "Pies",
+      "in": "Pulgadas",
+      "kg": "Kilogramos",
+      "g": "Gramos",
+      "mg": "Miligramos",
+      "lb": "Libras",
+      "oz": "Onzas",
+      "c": "Celsius",
+      "f": "Fahrenheit",
+      "k": "Kelvin"
+    },
+    "errors": {
+      "belowAbsoluteZero": "Por debajo del cero absoluto (0 K)",
+      "unknownUnit": "Unidad desconocida"
+    }
+  },
+  "cron-parser": {
+    "expression": "Expresión Cron",
+    "format": "Formato: minuto (0-59) hora (0-23) día (1-31) mes (1-12) día de semana (0-6)",
+    "explanation": "Explicación",
+    "examples": "Ejemplos comunes",
+    "placeholderEmpty": "Introduce una expresión cron",
+    "invalid": "Formato cron inválido. Esperado: minuto hora día mes día-semana",
+    "labels": {
+      "minute": "Minuto",
+      "hour": "Hora",
+      "day": "Día",
+      "month": "Mes",
+      "weekday": "Día de semana",
+      "everyMinute": "Cada minuto",
+      "everyHour": "Cada hora",
+      "everyDay": "Todos los días",
+      "everyMonth": "Cada mes",
+      "atMidnight": "A medianoche (00:00)",
+      "seconds": "Segundos"
+    },
+    "exampleDescs": {
+      "midnight": "Todos los días a medianoche",
+      "weekday9": "Días laborables a las 9 AM",
+      "every5min": "Cada 5 minutos",
+      "every6h": "Cada 6 horas"
+    },
+    "phrases": {
+      "everySecond": "cada segundo",
+      "value": "a las {n}",
+      "namedValue": "{name}",
+      "range": "de {from} a {to}",
+      "step": "cada {interval} {unit}",
+      "boundedStep": "de {from} a {to}, cada {interval} {unit}",
+      "stepFrom": "desde {from}, cada {interval} {unit}",
+      "list": "en {values}"
+    },
+    "units": {
+      "seconds": "segundos",
+      "minutes": "minutos",
+      "hours": "horas",
+      "days": "días",
+      "months": "meses"
+    },
+    "errors": {
+      "invalidFieldCount": "Se esperaban 5 campos (o 6 con segundos), separados por espacios.",
+      "invalidSyntax": "Ese token no es sintaxis cron válida.",
+      "valueOutOfRange": "Un valor está fuera del rango permitido para su campo.",
+      "invalidRangeOrder": "El inicio del rango no puede superar el fin.",
+      "invalidStep": "El intervalo del paso debe ser al menos 1."
+    }
+  },
+  "env-parser": {
+    "input": "Archivo .env",
+    "placeholder": "CLAVE=valor",
+    "parsed": "Variables analizadas",
+    "key": "Clave",
+    "value": "Valor",
+    "type": "Tipo",
+    "jsonOutput": "Salida JSON",
+    "copy": "Copiar",
+    "duplicates": "Claves duplicadas (prevalece el último valor): {keys}"
+  },
+  "sql-formatter": {
+    "input": "Consulta SQL",
+    "indent": "Tamaño de sangría",
+    "output": "SQL formateado",
+    "copy": "Copiar"
+  },
+  "yaml-formatter": {
+    "input": "YAML de entrada",
+    "output": "YAML formateado",
+    "indent": "Sangría",
+    "sortKeys": "Ordenar claves",
+    "copy": "Copiar"
+  },
+  "html-formatter": {
+    "input": "HTML de entrada",
+    "output": "HTML formateado",
+    "indent": "Sangría",
+    "copy": "Copiar"
+  },
+  "csv-json": {
+    "input": "Entrada",
+    "output": "Salida",
+    "delimiter": "Delimitador",
+    "swap": "Intercambiar",
+    "copy": "Copiar"
+  },
+  "json-path": {
+    "json": "JSON",
+    "path": "Expresión JSONPath",
+    "hint": "Soporta $.a.b, array[0], comodín [*] o .*",
+    "result": "Resultado",
+    "copy": "Copiar"
+  },
+  "image-base64": {
+    "dropzone": "Suelta una imagen aquí o haz clic para elegir",
+    "or": "PNG, JPG, SVG, WebP, GIF…",
+    "file": "Archivo",
+    "mime": "MIME",
+    "originalSize": "Tamaño original",
+    "encodedSize": "Tamaño codificado",
+    "dataUri": "Data URI",
+    "copy": "Copiar",
+    "copyCss": "Copiar como CSS"
+  },
+  "user-agent": {
+    "input": "Cadena User-Agent",
+    "browser": "Navegador",
+    "os": "Sistema operativo",
+    "device": "Dispositivo",
+    "engine": "Motor"
+  },
+  "mime-type": {
+    "search": "Buscar por extensión o tipo MIME",
+    "placeholder": "ej. pdf, image, application/json",
+    "extension": "Extensión",
+    "mime": "Tipo MIME",
+    "copy": "Copiar",
+    "none": "Sin coincidencias",
+    "count": "{count} resultados"
+  },
+  "nanoid": {
+    "size": "Longitud",
+    "count": "Cantidad",
+    "alphabet": "Alfabeto",
+    "reset": "Restablecer",
+    "generate": "Generar",
+    "result": "IDs generados",
+    "copy": "Copiar todo"
+  },
+  "text-stats": {
+    "input": "Texto",
+    "chars": "Caracteres",
+    "charsNoSpace": "Caracteres (sin espacios)",
+    "words": "Palabras",
+    "lines": "Líneas",
+    "sentences": "Oraciones",
+    "paragraphs": "Párrafos",
+    "avgWordLen": "Longitud media de palabra",
+    "readingTime": "Tiempo de lectura",
+    "speakingTime": "Tiempo al hablar",
+    "topWords": "Palabras más frecuentes"
+  },
+  "api-request": {
+    "send": "Enviar",
+    "sending": "Enviando…",
+    "clear": "Limpiar",
+    "headers": "Headers",
+    "addHeader": "Agregar header",
+    "headerKey": "Clave header",
+    "headerValue": "Valor header",
+    "remove": "Quitar",
+    "bodyJson": "Body (JSON raw)",
+    "requestPreview": "Vista previa del request",
+    "status": "Estado",
+    "duration": "Duración",
+    "response": "Response",
+    "responseHeaders": "Headers de respuesta",
+    "responseBody": "Body de respuesta",
+    "viewAuto": "AUTO",
+    "copyAsCurl": "Copiar como cURL",
+    "sendShortcutHint": "Enter (URL) · Cmd/Ctrl+Enter (body JSON)",
+    "collectionsOptional": "Colecciones (opcional)",
+    "enableCollections": "Habilitar colecciones locales (localStorage)",
+    "collectionNamePlaceholder": "Nombre de colección",
+    "saveCollection": "Guardar request",
+    "emptyCollections": "Aún no hay requests guardados.",
+    "collapseList": "Contraer",
+    "expandList": "Expandir",
+    "load": "Cargar",
+    "delete": "Eliminar",
+    "invalidUrl": "URL inválida. Incluye http:// o https://",
+    "invalidJsonBody": "El body debe ser JSON válido para POST/PUT/PATCH.",
+    "invalidHeader": "Nombre o valor de header inválido.",
+    "networkError": "La petición falló. Puede estar bloqueada por CORS o por la red.",
+    "timeoutError": "La petición agotó el tiempo tras {seconds}s.",
+    "canceled": "Petición cancelada.",
+    "payloadTruncated": "Respuesta truncada a {mb} MB para mantener la UI fluida.",
+    "cancel": "Cancelar",
+    "storageFull": "No se pudo guardar: el almacenamiento del navegador está lleno o no disponible.",
+    "nameRequired": "El nombre de la colección es obligatorio.",
+    "responseHeadersLimited": "El navegador solo expone headers permitidos por CORS. Si la API no envía Access-Control-Expose-Headers, algunos headers no se mostrarán.",
+    "corsDisclaimer": "Las peticiones desde navegador pueden ser bloqueadas por políticas CORS. Si el endpoint no permite tu origen, el request puede fallar aunque la API esté activa.",
+    "download": "Descargar",
+    "openInNewTab": "Abrir",
+    "saved": "guardadas"
+  },
+  "log-formatter": {
+    "input": "Logs crudos",
+    "prettyOutput": "Salida formateada",
+    "inspector": "Inspector",
+    "filterByKey": "Buscar por key (ej. req.url)",
+    "filterByValue": "Buscar por valor (ej. 500, /api, timeout)",
+    "cleanMode": "Modo clean",
+    "detected": "Entradas detectadas",
+    "clear": "Limpiar",
+    "noMatches": "No hay logs que coincidan con el filtro.",
+    "supportedFormats": "Auto-detección compatible con logs de Laravel, JSON line, JSON embebido en texto y formatos comunes de Node como Pino/Winston."
+  },
+  "numbase": {
+    "hint": "escribe en cualquier fila — las demás se actualizan al instante",
+    "bases": {
+      "bin": "binario",
+      "oct": "octal",
+      "dec": "decimal",
+      "hex": "hex"
+    }
+  },
+  "string-escape": {
+    "modeEscape": "escapar",
+    "modeUnescape": "desescapar",
+    "hintEscape": "pega texto sin escapar → míralo escapado en cada formato",
+    "hintUnescape": "pega texto escapado → míralo decodificado en cada formato",
+    "placeholder": "Pega cualquier texto…",
+    "decodeError": "No se puede convertir",
+    "formats": {
+      "json": "Cadena JSON",
+      "html": "HTML",
+      "xml": "XML",
+      "url": "URL (encodeURI)",
+      "url-component": "Componente de URL",
+      "sql": "SQL (comilla simple)",
+      "js": "JavaScript",
+      "python": "Python",
+      "csv": "Campo CSV",
+      "shell-single": "Shell (comilla simple)",
+      "shell-double": "Shell (comilla doble)",
+      "regex": "Literal de regex"
+    }
+  },
+  "curl-to-code": {
+    "modeCurlToCode": "cURL → código",
+    "modeCodeToCurl": "código → cURL",
+    "curlInput": "Comando cURL",
+    "codeInput": "Código {source}",
+    "curlOutput": "Comando cURL",
+    "curlPlaceholder": "curl https://example.com",
+    "codePlaceholder": "fetch(\"https://example.com\")",
+    "parseError": "No se pudo interpretar",
+    "hint": "Parser best-effort: lee el código que genera esta herramienta (todos los destinos salvo Go, que es solo de salida) y formatos comunes escritos a mano. Plantillas y expresiones dinámicas pueden requerir ajustes manuales.",
+    "errors": {
+      "empty": "La entrada está vacía.",
+      "missingUrl": "No se encontró una URL.",
+      "invalidUrl": "URL inválida: {detail}",
+      "invalidMethod": "Método HTTP no válido: {detail}",
+      "notFound": "No se encontró {detail} en el código.",
+      "unbalanced": "Paréntesis o llaves sin cerrar en {detail}.",
+      "unknownSource": "Origen no soportado: {detail}"
+    }
+  }
+}

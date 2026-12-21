@@ -1,0 +1,8 @@
+{
+  "name": "browsertools.dev",
+  "nameShort": "browsertools",
+  "tagline": "La navaja suiza del navegador para devs",
+  "description": "Decodificadores, generadores, formateadores y más. Todo se ejecuta 100% en tu navegador: sin servidores, sin cookies, sin anuncios.",
+  "homeTitle": "browsertools.dev – Herramientas para devs en tu navegador",
+  "homeDescription": "Herramientas gratis para devs: formateador JSON, minificador CSS, curl a código, JSONPath, generadores de UUID y hash y más de 40. Todo en tu navegador."
+}

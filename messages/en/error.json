@@ -1,0 +1,7 @@
+{
+  "title": "Something went wrong",
+  "description": "An unexpected client-side error occurred while loading this page. You can try again or go back home.",
+  "retry": "Try again",
+  "home": "Back to home",
+  "digest": "Error ID"
+}

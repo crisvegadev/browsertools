@@ -1,0 +1,336 @@
+{
+  "common": {
+    "input": "Input",
+    "output": "Output",
+    "copy": "Copy",
+    "copied": "Copied",
+    "size": "Size",
+    "saved": "saved",
+    "category": "Category",
+    "from": "From",
+    "to": "To",
+    "download": "Download",
+    "generate": "Generate",
+    "explanation": "Explanation",
+    "examples": "Common Examples",
+    "statistics": "Statistics",
+    "preview": "Preview",
+    "invalid": "Invalid input"
+  },
+  "qr-code": {
+    "text": "Text or URL",
+    "placeholder": "https://browsertools.dev",
+    "size": "Size",
+    "generate": "Generate QR",
+    "download": "Download PNG"
+  },
+  "markdown-html": {
+    "markdown": "Markdown",
+    "placeholder": "# Heading\n\nWrite markdown here...",
+    "editor": "Editor",
+    "split": "Split",
+    "preview": "Preview",
+    "htmlOutput": "HTML Output",
+    "copy": "Copy",
+    "persist": "Persist",
+    "shortcutSave": "Cmd/Ctrl+S exports .md"
+  },
+  "css-minifier": {
+    "input": "Input CSS",
+    "output": "Minified",
+    "placeholder": "Paste CSS code here...",
+    "size": "Size",
+    "copy": "Copy",
+    "saved": "saved"
+  },
+  "xml-formatter": {
+    "input": "Input XML",
+    "output": "Formatted",
+    "placeholder": "<root><item /></root>",
+    "copy": "Copy",
+    "invalid": "Invalid XML"
+  },
+  "unit-converter": {
+    "category": "Category",
+    "from": "From",
+    "to": "To",
+    "categories": {
+      "length": "Length",
+      "weight": "Weight",
+      "temperature": "Temperature"
+    },
+    "units": {
+      "m": "Meters",
+      "km": "Kilometers",
+      "cm": "Centimeters",
+      "mm": "Millimeters",
+      "mi": "Miles",
+      "yd": "Yards",
+      "ft": "Feet",
+      "in": "Inches",
+      "kg": "Kilograms",
+      "g": "Grams",
+      "mg": "Milligrams",
+      "lb": "Pounds",
+      "oz": "Ounces",
+      "c": "Celsius",
+      "f": "Fahrenheit",
+      "k": "Kelvin"
+    },
+    "errors": {
+      "belowAbsoluteZero": "Below absolute zero (0 K)",
+      "unknownUnit": "Unknown unit"
+    }
+  },
+  "cron-parser": {
+    "expression": "Cron Expression",
+    "format": "Format: minute (0-59) hour (0-23) day (1-31) month (1-12) weekday (0-6)",
+    "explanation": "Explanation",
+    "examples": "Common Examples",
+    "placeholderEmpty": "Enter a cron expression above",
+    "invalid": "Invalid cron format. Expected: minute hour day month weekday",
+    "labels": {
+      "minute": "Minute",
+      "hour": "Hour",
+      "day": "Day",
+      "month": "Month",
+      "weekday": "Weekday",
+      "everyMinute": "Every minute",
+      "everyHour": "Every hour",
+      "everyDay": "Every day",
+      "everyMonth": "Every month",
+      "atMidnight": "At midnight (00:00)",
+      "seconds": "Seconds"
+    },
+    "exampleDescs": {
+      "midnight": "Every day at midnight",
+      "weekday9": "Every weekday at 9 AM",
+      "every5min": "Every 5 minutes",
+      "every6h": "Every 6 hours"
+    },
+    "phrases": {
+      "everySecond": "every second",
+      "value": "at {n}",
+      "namedValue": "{name}",
+      "range": "from {from} to {to}",
+      "step": "every {interval} {unit}",
+      "boundedStep": "from {from} to {to}, every {interval} {unit}",
+      "stepFrom": "from {from}, every {interval} {unit}",
+      "list": "at {values}"
+    },
+    "units": {
+      "seconds": "seconds",
+      "minutes": "minutes",
+      "hours": "hours",
+      "days": "days",
+      "months": "months"
+    },
+    "errors": {
+      "invalidFieldCount": "Expected 5 fields (or 6 with seconds), separated by spaces.",
+      "invalidSyntax": "That token is not valid cron syntax.",
+      "valueOutOfRange": "A value is outside the allowed range for its field.",
+      "invalidRangeOrder": "The range start must not exceed the range end.",
+      "invalidStep": "The step interval must be at least 1."
+    }
+  },
+  "env-parser": {
+    "input": ".env File",
+    "placeholder": "KEY=value",
+    "parsed": "Parsed Variables",
+    "key": "Key",
+    "value": "Value",
+    "type": "Type",
+    "jsonOutput": "JSON Output",
+    "copy": "Copy",
+    "duplicates": "Duplicate keys (last value wins): {keys}"
+  },
+  "sql-formatter": {
+    "input": "SQL Query",
+    "indent": "Indent size",
+    "output": "Formatted SQL",
+    "copy": "Copy"
+  },
+  "yaml-formatter": {
+    "input": "Input YAML",
+    "output": "Formatted YAML",
+    "indent": "Indent",
+    "sortKeys": "Sort keys",
+    "copy": "Copy"
+  },
+  "html-formatter": {
+    "input": "Input HTML",
+    "output": "Formatted HTML",
+    "indent": "Indent",
+    "copy": "Copy"
+  },
+  "csv-json": {
+    "input": "Input",
+    "output": "Output",
+    "delimiter": "Delimiter",
+    "swap": "Swap",
+    "copy": "Copy"
+  },
+  "json-path": {
+    "json": "JSON",
+    "path": "JSONPath expression",
+    "hint": "Supports $.a.b, array[0], wildcard [*] or .*",
+    "result": "Result",
+    "copy": "Copy"
+  },
+  "image-base64": {
+    "dropzone": "Drop an image here or click to choose",
+    "or": "PNG, JPG, SVG, WebP, GIF…",
+    "file": "File",
+    "mime": "MIME",
+    "originalSize": "Original size",
+    "encodedSize": "Encoded size",
+    "dataUri": "Data URI",
+    "copy": "Copy",
+    "copyCss": "Copy as CSS"
+  },
+  "user-agent": {
+    "input": "User-Agent string",
+    "browser": "Browser",
+    "os": "Operating System",
+    "device": "Device",
+    "engine": "Engine"
+  },
+  "mime-type": {
+    "search": "Search by extension or MIME type",
+    "placeholder": "e.g. pdf, image, application/json",
+    "extension": "Extension",
+    "mime": "MIME type",
+    "copy": "Copy",
+    "none": "No matches",
+    "count": "{count} results"
+  },
+  "nanoid": {
+    "size": "Length",
+    "count": "Count",
+    "alphabet": "Alphabet",
+    "reset": "Reset",
+    "generate": "Generate",
+    "result": "Generated IDs",
+    "copy": "Copy all"
+  },
+  "text-stats": {
+    "input": "Text",
+    "chars": "Characters",
+    "charsNoSpace": "Characters (no spaces)",
+    "words": "Words",
+    "lines": "Lines",
+    "sentences": "Sentences",
+    "paragraphs": "Paragraphs",
+    "avgWordLen": "Avg word length",
+    "readingTime": "Reading time",
+    "speakingTime": "Speaking time",
+    "topWords": "Top words"
+  },
+  "api-request": {
+    "send": "Send",
+    "sending": "Sending…",
+    "clear": "Clear",
+    "headers": "Headers",
+    "addHeader": "Add header",
+    "headerKey": "Header key",
+    "headerValue": "Header value",
+    "remove": "Remove",
+    "bodyJson": "Body (raw JSON)",
+    "requestPreview": "Request preview",
+    "status": "Status",
+    "duration": "Duration",
+    "response": "Response",
+    "responseHeaders": "Response headers",
+    "responseBody": "Response body",
+    "viewAuto": "AUTO",
+    "copyAsCurl": "Copy as cURL",
+    "sendShortcutHint": "Enter (URL) · Cmd/Ctrl+Enter (JSON body)",
+    "collectionsOptional": "Collections (optional)",
+    "enableCollections": "Enable local collections (localStorage)",
+    "collectionNamePlaceholder": "Collection name",
+    "saveCollection": "Save request",
+    "emptyCollections": "No saved requests yet.",
+    "collapseList": "Collapse",
+    "expandList": "Expand",
+    "load": "Load",
+    "delete": "Delete",
+    "invalidUrl": "Invalid URL. Include http:// or https://",
+    "invalidJsonBody": "Body must be valid JSON for POST/PUT/PATCH requests.",
+    "invalidHeader": "Invalid header name or value.",
+    "networkError": "Request failed. This may be blocked by CORS or network rules.",
+    "timeoutError": "Request timed out after {seconds}s.",
+    "canceled": "Request canceled.",
+    "payloadTruncated": "Response truncated at {mb} MB to keep the UI responsive.",
+    "cancel": "Cancel",
+    "storageFull": "Could not save: browser storage is full or unavailable.",
+    "nameRequired": "Collection name is required.",
+    "responseHeadersLimited": "Browsers only expose CORS-allowed response headers. If the API does not send Access-Control-Expose-Headers, some headers will be hidden.",
+    "corsDisclaimer": "Browser requests can be blocked by CORS policies. If an endpoint does not allow your origin, the request may fail even when the API is online.",
+    "download": "Download",
+    "openInNewTab": "Open",
+    "saved": "saved"
+  },
+  "log-formatter": {
+    "input": "Raw logs",
+    "prettyOutput": "Pretty output",
+    "inspector": "Inspector",
+    "filterByKey": "Filter by key (e.g. req.url)",
+    "filterByValue": "Filter by value (e.g. 500, /api, timeout)",
+    "cleanMode": "Clean mode",
+    "detected": "Detected entries",
+    "clear": "Clear",
+    "noMatches": "No log entries match this filter.",
+    "supportedFormats": "Auto-detect supports Laravel logs, JSON lines, embedded JSON in text, and common Node formats like Pino/Winston."
+  },
+  "numbase": {
+    "hint": "type in any row — the others update live",
+    "bases": {
+      "bin": "binary",
+      "oct": "octal",
+      "dec": "decimal",
+      "hex": "hex"
+    }
+  },
+  "string-escape": {
+    "modeEscape": "escape",
+    "modeUnescape": "unescape",
+    "hintEscape": "paste raw text → see escaped in each format",
+    "hintUnescape": "paste escaped text → see decoded in each format",
+    "placeholder": "Paste any text…",
+    "decodeError": "Cannot convert",
+    "formats": {
+      "json": "JSON string",
+      "html": "HTML",
+      "xml": "XML",
+      "url": "URL (encodeURI)",
+      "url-component": "URL component",
+      "sql": "SQL (single quote)",
+      "js": "JavaScript",
+      "python": "Python",
+      "csv": "CSV field",
+      "shell-single": "Shell (single-quote)",
+      "shell-double": "Shell (double-quote)",
+      "regex": "Regex literal"
+    }
+  },
+  "curl-to-code": {
+    "modeCurlToCode": "cURL → code",
+    "modeCodeToCurl": "code → cURL",
+    "curlInput": "cURL command",
+    "codeInput": "{source} code",
+    "curlOutput": "cURL command",
+    "curlPlaceholder": "curl https://example.com",
+    "codePlaceholder": "fetch(\"https://example.com\")",
+    "parseError": "Could not parse",
+    "hint": "Best-effort parser: it reads the code this tool generates (all targets except Go, which is output-only) and common hand-written forms. Templates and dynamic expressions may need manual fixes.",
+    "errors": {
+      "empty": "The input is empty.",
+      "missingUrl": "No URL found.",
+      "invalidUrl": "Invalid URL: {detail}",
+      "invalidMethod": "Invalid HTTP method: {detail}",
+      "notFound": "Could not find {detail} in the code.",
+      "unbalanced": "Unbalanced brackets in {detail}.",
+      "unknownSource": "Unsupported source: {detail}"
+    }
+  }
+}
