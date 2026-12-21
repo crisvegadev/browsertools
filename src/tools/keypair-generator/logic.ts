@@ -106,12 +106,47 @@ export async function generateKeyPair(
   };
 }
 
-export const KEY_ALGOS: { value: KeyAlgo; label: string; supportsEncryption: boolean }[] = [
-  { value: "RSA-2048", label: "RSA 2048", supportsEncryption: true },
-  { value: "RSA-3072", label: "RSA 3072", supportsEncryption: true },
-  { value: "RSA-4096", label: "RSA 4096", supportsEncryption: true },
-  { value: "ECDSA-P256", label: "ECDSA P-256", supportsEncryption: false },
-  { value: "ECDSA-P384", label: "ECDSA P-384", supportsEncryption: false },
-  { value: "ECDSA-P521", label: "ECDSA P-521", supportsEncryption: false },
-  { value: "Ed25519", label: "Ed25519", supportsEncryption: false },
+export type KeyFamilyId = "RSA" | "ECDSA" | "Ed25519";
+
+export interface KeyFamily {
+  id: KeyFamilyId;
+  /** RSA can sign or encrypt; the others only sign. */
+  supportsEncryption: boolean;
+  variants: { algo: KeyAlgo; label: string }[];
+}
+
+export const KEY_FAMILIES: KeyFamily[] = [
+  {
+    id: "RSA",
+    supportsEncryption: true,
+    variants: [
+      { algo: "RSA-2048", label: "2048" },
+      { algo: "RSA-3072", label: "3072" },
+      { algo: "RSA-4096", label: "4096" },
+    ],
+  },
+  {
+    id: "ECDSA",
+    supportsEncryption: false,
+    variants: [
+      { algo: "ECDSA-P256", label: "P-256" },
+      { algo: "ECDSA-P384", label: "P-384" },
+      { algo: "ECDSA-P521", label: "P-521" },
+    ],
+  },
+  { id: "Ed25519", supportsEncryption: false, variants: [{ algo: "Ed25519", label: "Ed25519" }] },
 ];
+
+export function familyOf(algo: KeyAlgo): KeyFamily {
+  const family = KEY_FAMILIES.find((f) => f.variants.some((v) => v.algo === algo));
+  if (!family) throw new Error(`Unknown key algorithm: ${algo}`);
+  return family;
+}
+
+export type KeyKind = "public" | "private";
+export type KeyFormat = "pem" | "jwk";
+
+export function keyFileName(algo: KeyAlgo, kind: KeyKind, format: KeyFormat): string {
+  const ext = format === "pem" ? "pem" : "jwk.json";
+  return `${algo.toLowerCase()}-${kind}.${ext}`;
+}
